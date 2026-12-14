@@ -74,7 +74,8 @@ class PaymentController extends GetxController {
     }
   }
 
-  Future<Map<String, dynamic>?> createPaymentIntent(String amount, String currency) async {
+  Future<Map<String, dynamic>?> createPaymentIntent(
+      String amount, String currency) async {
     try {
       int amountInCents = (double.parse(amount) * 100).toInt();
 
@@ -127,7 +128,8 @@ class PaymentController extends GetxController {
       if (response.statusCode == 200) {
         // AppUtils.showToast(message: '✅ Refund processed successfully.');
       } else {
-        throw Exception('⚠️ Refund could not be processed. Please contact support.');
+        throw Exception(
+            '⚠️ Refund could not be processed. Please contact support.');
       }
     } catch (e) {
       handlePaymentError(e);
