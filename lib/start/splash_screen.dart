@@ -1,8 +1,6 @@
 import 'dart:async';
-
 import 'package:biouwa/constant.dart';
 import 'package:biouwa/helper/text_widget.dart';
-import 'package:biouwa/screens/login/login_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
 
